@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ScreenGuard</string>
+    <string name="reminder_channel_name">20-20-20 Reminders</string>
+    <string name="reminder_channel_description">Periodic reminders to rest your eyes</string>
+    <string name="reminder_title">Time for an eye break 👀</string>
+    <string name="reminder_body">Look at something 20 feet away for 20 seconds.</string>
+</resources>
